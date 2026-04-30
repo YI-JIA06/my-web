@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>徐翊嘉的個人網頁</title>
+    <style>
+        /* 全域樣式設定 */
+        body {
+            font-family: "Microsoft JhengHei", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        h1 { color: #1a73e8; border-bottom: 2px solid #1a73e8; padding-bottom: 10px; }
+        h2 { color: #5f6368; font-size: 1.2em; }
+
+        /* 內容區塊預設隱藏 */
+        .desktop-view, .mobile-view { display: none; }
+
+        /* --- 桌電版邏輯：寬度大於 768px --- */
+        @media screen and (min-width: 768px) {
+            .desktop-view { display: block; }
+            .content-grid { display: flex; gap: 30px; margin-top: 20px; }
+            .section { flex: 1; background: #e8f0fe; padding: 20px; border-radius: 8px; }
+            .tag { display: inline-block; background: #1a73e8; color: white; padding: 5px 12px; border-radius: 20px; margin: 5px; }
+        }
+
+        /* --- 手機版邏輯：寬度小於 767px --- */
+        @media screen and (max-width: 767px) {
+            .mobile-view { display: block; }
+            .card { padding: 20px; margin: 10px; }
+            .section { border-left: 5px solid #1a73e8; padding-left: 15px; margin-bottom: 25px; }
+            h1 { font-size: 1.5em; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        
+        <!-- 1. 桌電版內容 (電腦螢幕看到的佈局) -->
+        <div class="desktop-view">
+            <h1>徐翊嘉的個人主頁 (Desktop)</h1>
+            <div class="content-grid">
+                <div class="section">
+                    <h3>👤 個人簡介</h3>
+                    <p>我是 <strong>資工2A 徐翊嘉</strong>。</p>
+                    <p>目前就讀於朝陽科技大學資訊工程系，致力於軟體開發與技術學習。</p>
+                </div>
+                <div class="section">
+                    <h3>🎯 興趣與休閒</h3>
+                    <p><strong>專業興趣：</strong> <span class="tag">資訊安全</span></p>
+                    <p><strong>生活休閒：</strong> <span class="tag">打球</span> <span class="tag">騎車</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. 手機版內容 (手機瀏覽看到的佈局) -->
+        <div class="mobile-view">
+            <h1>徐翊嘉 (Mobile)</h1>
+            <div class="section">
+                <h3>👤 關於我</h3>
+                <p>我是資工2A的徐翊嘉。歡迎來到我的行動版網頁！</p>
+            </div>
+            <div class="section">
+                <h3>🛡️ 專業興趣</h3>
+                <p>對<strong>資訊安全</strong>領域充滿熱情。</p>
+            </div>
+            <div class="section">
+                <h3>🏍️ 休閒愛好</h3>
+                <p>平常喜歡<strong>打球</strong>與<strong>騎車</strong>出遊。</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
